@@ -7,7 +7,6 @@ node --version
 
 # v26.7.0
 
-
 npm ci && npm run verify
 
 # ✔ orderedPair sorts two numbers ascending (1.9261ms)
@@ -23,4 +22,13 @@ npm ci && npm run verify
 # ℹ duration_ms 211.8452
 
 git init -b main
+git status
+git add .
+git commit -m "chore: initialize CI/CD lab"
+
+git remote add origin git@github.com:bkotyrev/debug-github-actions.git
+git branch -M main
+git push -u origin main
+
+git switch -c fix/ci-pipeline
 ```
